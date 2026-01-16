@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+}
+
+/* Product Card */
+.card {
+    background-color: white;
+    width: 320px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Image */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Price */
+.price {
+    color: green;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Description */
+.description {
+    font-size: 14px;
+    color: #555;
+    margin: 15px 0;
+}
+
+/* Button */
+button {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e65c00;
+}
